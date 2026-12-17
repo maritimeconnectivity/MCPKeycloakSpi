@@ -1,4 +1,4 @@
-FROM quay.io/keycloak/keycloak:26.8.2
+FROM quay.io/keycloak/keycloak:26.8.3
 
 # Set the environmental variables
 ENV KC_DB=postgres
